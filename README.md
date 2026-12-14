@@ -67,3 +67,17 @@ Desenvolvedor em formação, apaixonado por tecnologia e desenvolvimento de soft
 **Transformando conhecimento em código.**
 
 </div>
+
+---
+
+## 📬 Entre em contato
+
+- 💼 [LinkedIn](https://linkedin.com/in/william-gustavo-ms)
+- 💻 [GitHub](https://github.com/William26gu)
+- 📧 [E-mail](mailto:wgustavo.2604@gmail.com)
+
+---
+
+<div align="center">
+  Desenvolvido por William Gustavo 💻
+</div>
